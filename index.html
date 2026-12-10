@@ -1007,7 +1007,8 @@ body {
 
   .m-grp { padding: 7px 16px; display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
   .m-item + .m-grp { margin-top: 18px; }
-  .m-grp .m-anno { color: var(--ink); }
+  .m-grp .m-anno { color: var(--ink); text-transform: none; letter-spacing: 0; font-size: 12px; }
+  .m-grp .m-anno::first-letter { text-transform: uppercase; }
   .m-item + .m-item { border-top: 1px solid var(--hairline); }
   .m-row {
     display: grid; grid-template-columns: 30px 1fr auto; gap: 2px 8px; align-items: baseline;
