@@ -129,7 +129,7 @@ body {
   font-size: 9px;
   letter-spacing: 0.1em;
   color: var(--muted);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .cell .lbl { font-size: 13px; font-weight: 500; margin-top: 6px; }
 .cell .lbl-md { font-size: 16px; font-weight: 500; margin-top: 6px; letter-spacing: -0.01em; }
@@ -189,7 +189,7 @@ body {
 }
 .screen .row-status { font-size: 18px; opacity: 0.9; }
 .screen .row-status > span:first-child { color: var(--screen-blue); }
-#screen-mode { color: var(--screen-purple); }
+#screen-mode { display: none; }
 .screen .blink { animation: blink 1.2s steps(2) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .screen h2 {
@@ -481,7 +481,7 @@ body {
 .num .anno {
   font-size: 9px;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
+  text-transform: none;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -557,7 +557,7 @@ body {
   letter-spacing: 0.1em;
   color: var(--muted);
   margin-top: 5px;
-  text-transform: uppercase;
+  text-transform: none;
 }
 .tr.on { background: var(--ink); color: var(--bg); }
 .tr.on .micro { color: var(--bg); opacity: 0.7; }
@@ -606,7 +606,7 @@ body {
   font-size: 9px;
   letter-spacing: 0.1em;
   color: var(--muted);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .modal-close {
   background: none;
@@ -647,7 +647,7 @@ body {
   font-size: 9px;
   letter-spacing: 0.1em;
   color: var(--muted);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .modal input, .modal textarea {
   font-family: 'Share Tech Mono', ui-monospace, monospace;
@@ -868,7 +868,7 @@ body {
     font-size: 9px;
     letter-spacing: 0.08em;
     color: var(--muted);
-    text-transform: uppercase;
+    text-transform: none;
     text-align: right;
     line-height: 1.4;
   }
@@ -906,7 +906,7 @@ body {
   font-size: 9px;
   letter-spacing: 0.1em;
   color: var(--muted);
-  text-transform: uppercase;
+  text-transform: none;
 }
 .credit .val {
   font-size: 13px;
@@ -930,14 +930,14 @@ body {
   gap: 4px;
   align-self: start;
 }
-.info-side .k { text-transform: uppercase; }
+.info-side .k { text-transform: none; }
 .info-desc { white-space: pre-line; }
 .info-media { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 14px; }
 .info-media[hidden] { display: none; }
 .media-item { margin: 0; display: flex; flex-direction: column; gap: 6px; }
 .media-item video { display: block; width: 100%; max-height: 62vh; background: #000; border: 1px solid var(--ink); }
 .media-item audio { display: block; width: 100%; height: 40px; }
-.media-item figcaption { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.media-item figcaption { font-size: 10px; letter-spacing: 0.1em; text-transform: none; color: var(--muted); }
 .m-card .m-media { display: flex; flex-direction: column; gap: 12px; margin-bottom: 14px; }
 .preview { cursor: pointer; }
 /* thumbnails → full-screen viewer */
@@ -992,7 +992,7 @@ body {
   .frame { display: none !important; }
   .m-site { display: block; min-height: 100vh; padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 
-  .m-anno { font-size: 10px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+  .m-anno { font-size: 10px; letter-spacing: 0.1em; color: var(--muted); text-transform: none; }
   .m-dot { width: 9px; height: 9px; border-radius: 50%; border: 1px solid var(--ink); display: inline-block; flex-shrink: 0; }
   .m-dot.narrative { background: #2A7BC5; } .m-dot.music { background: #5BBE5B; }
   .m-dot.installations { background: #C2ABE8; } .m-dot.film { background: #FF6B1F; }
@@ -1004,7 +1004,7 @@ body {
   .m-grp { padding: 7px 16px; display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline); }
   .m-item + .m-grp { margin-top: 18px; }
   .m-grp .m-anno { color: var(--ink); text-transform: none; letter-spacing: 0; font-size: 12px; }
-  .m-grp .m-anno::first-letter { text-transform: uppercase; }
+  .m-grp .m-anno::first-letter { text-transform: none; }
   .m-item + .m-item { border-top: 1px solid var(--hairline); }
   .m-row {
     display: grid; grid-template-columns: 1fr auto; gap: 2px 8px; align-items: baseline;
@@ -1021,7 +1021,7 @@ body {
   .m-card p + p { margin-top: 10px; }
   .m-card .m-org { font-size: 11px; color: var(--muted); margin-bottom: 10px; }
   .m-card dl { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
-  .m-card dt { font-size: 10px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+  .m-card dt { font-size: 10px; letter-spacing: 0.1em; color: var(--muted); text-transform: none; }
   .m-card dd { font-size: 12px; }
 
   .m-view[hidden] { display: none; }
@@ -1033,7 +1033,7 @@ body {
   .m-lang button.on { background: var(--ink); color: var(--bg); }
   .m-links { border-top: 1px solid var(--ink); margin: 0 16px; }
   .m-links a { display: flex; justify-content: space-between; padding: 14px 0; border-bottom: 1px solid var(--ink); text-decoration: none; color: var(--ink); font-size: 13px; }
-  .m-links a span:first-child { font-size: 10px; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; align-self: center; }
+  .m-links a span:first-child { font-size: 10px; letter-spacing: 0.1em; color: var(--muted); text-transform: none; align-self: center; }
   .m-credit { padding: 28px 16px; font-size: 11px; color: var(--muted); }
   .m-credit a { color: var(--ink); }
 
@@ -1071,7 +1071,7 @@ body {
 .bio-cell p { font-size: 15px; line-height: 1.5; }
 .bio-cell { gap: 8px; }
 .bio-cell .bio-clients { font-size: 11px; line-height: 1.45; color: var(--muted); }
-.bio-cell .bio-clients span { text-transform: uppercase; letter-spacing: 0.1em; font-size: 9.5px; margin-right: 4px; color: var(--ink); }
+.bio-cell .bio-clients span { text-transform: none; letter-spacing: 0.1em; font-size: 9.5px; margin-right: 4px; color: var(--ink); }
 
 @media (min-width: 881px) {
   /* project opens inside the device: info panel between controls and keyboard, keyboard folds down */
@@ -1126,7 +1126,7 @@ body {
   .frame.has-info:not(.closing) .ctl { height: 0; padding-top: 0; padding-bottom: 0; border-bottom-width: 0; overflow: hidden; }
   .frame.has-info:not(.closing) .ctl .corner { opacity: 0; }
   .frame.has-info:not(.closing) .ctl .lbl,
-  .frame.has-info:not(.closing) .ctl .micro { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .frame.has-info:not(.closing) .ctl .micro { font-size: 10px; letter-spacing: 0.08em; text-transform: none; }
   .frame.has-info:not(.closing) .ctl.fav .glyph { font-size: 12px; order: 2; }
   .frame.has-info:not(.closing) .ctl.fav .micro { order: 1; }
   .frame.has-info:not(.closing) .ctl.toy { background: var(--bg); pointer-events: none; }
@@ -1160,7 +1160,7 @@ body {
         <div>
           <div class="row row-status">
             <span><span class="blink">▶</span> <span id="now-file">play the keys</span></span>
-            <span id="screen-mode">synth</span>
+            <span id="screen-mode"></span>
           </div>
           <h2 id="screen-title">SOUND DESIGNER</h2>
           <div class="row row-meta">
@@ -1316,7 +1316,7 @@ body {
         <button type="submit">send →</button>
       </form>
       <div class="modal-foot">
-        <span>troitckiik@gmail.com</span>
+        <span>konstantin.troitskiy@sounddesign.institute</span>
         <span>tg @laskovoskoval</span>
       </div>
     </div>
@@ -1340,7 +1340,7 @@ body {
   <section class="m-view" id="m-contact" hidden>
     <div class="m-text"><p>Audio walks, podcasts, installations, film. In English, French or Russian — remotely or on site across Europe.</p></div>
     <div class="m-links">
-      <a href="mailto:troitckiik@gmail.com"><span>email</span><span>troitckiik@gmail.com</span></a>
+      <a href="mailto:konstantin.troitskiy@sounddesign.institute"><span>email</span><span>konstantin.troitskiy@sounddesign.institute</span></a>
       <a href="https://t.me/laskovoskoval" target="_blank" rel="noopener"><span>telegram</span><span>@laskovoskoval</span></a>
     </div>
   </section>
@@ -1928,7 +1928,7 @@ function labelNums() {
     const w = works[i];
     const a = cell.querySelector('.anno'), big = cell.querySelector('.num-big'), meta = cell.querySelector('.num-meta');
     if (meta) {               // wide cells: number · year, title, type
-      a.textContent = w ? `${String(i + 1).padStart(2, '0')} · ${w.year}` : '';
+      a.textContent = '';
       big.textContent = w ? w.name.toLowerCase() : '';
       meta.textContent = w ? w.dur : '';
     } else {                  // narrow cells: short title above the number
@@ -2307,7 +2307,7 @@ function submitContact(ev) {
   const f = ev.target;
   const name = f.elements.name.value.trim(), from = f.elements.email.value.trim(), msg = f.elements.message.value.trim();
   const body = msg + '\n\n— ' + name + ' (' + from + ')';
-  window.location.href = 'mailto:troitckiik@gmail.com?subject=' + encodeURIComponent('Project — ' + name) + '&body=' + encodeURIComponent(body);
+  window.location.href = 'mailto:konstantin.troitskiy@sounddesign.institute?subject=' + encodeURIComponent('Project — ' + name) + '&body=' + encodeURIComponent(body);
   const btn = f.querySelector('button[type="submit"]');
   btn.textContent = 'opening mail ✓';
   btn.disabled = true;
